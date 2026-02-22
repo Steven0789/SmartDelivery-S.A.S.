@@ -2,6 +2,18 @@ from pedido import Pedido
 from ruta import MotorRutas
 from repartidor import Repartidor, AsignadorRepartidores
 from tarifas import CalculadoraTarifas
+from motor_logistico import MotorLogistico
+
+motor = MotorLogistico()
+
+motor.procesar_envio(
+    "Bodega Central",
+    "Calle 45 #10-20",
+    3,                      # peso
+    "Seguro", "Express",    # *args
+    clima="lluvia",         # **kwargs
+    prioridad="alta"
+)
 
 pedido1 = Pedido(1, "Laura Gómez", "Santa rita mz5 lote 12", 3)
 
